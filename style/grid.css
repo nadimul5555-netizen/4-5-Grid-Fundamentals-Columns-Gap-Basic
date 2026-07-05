@@ -1,0 +1,22 @@
+.box{
+    border: 2px solid blue;
+    background-color: tomato;
+    height: 100px;
+}
+ .grid{
+    display: grid;
+    grid-template-columns: 200px 2fr 1fr 2fr 200px;
+    gap: 20px;
+    /* grid-template-columns: repeat(4,1fr); */
+
+ } 
+
+/* .grid{
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+    gap: 20px 30px;
+} */
+
+.grid{
+    grid-column: 1/3;
+}
